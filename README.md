@@ -63,6 +63,6 @@ dotnet run --project RobotVirtualSubnetDebugger
 
 - [macOS 网口、路由及回滚](https://github.com/LONG10222/RobotVirtualSubnetDebugger/blob/macos-support/docs/MACOS.md)
 - [项目路线图](docs/PHASE_ROADMAP.md)
-- [macOS 与 Windows 构建检查](https://github.com/LONG10222/RobotVirtualSubnetDebugger/actions/workflows/macos.yml)
+- [macOS 与 Windows 构建检查](https://github.com/LONG10222/RobotVirtualSubnetDebugger/blob/macos-support/.github/workflows/macos.yml)
 
 提交问题时，请附上系统和应用版本、主机角色、通信方式及相关日志。分享日志前请移除共享密钥、令牌和私人网络信息。
